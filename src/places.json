@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "name": "Gleneagles HealthCity",
+    "category": "Healthcare",
+    "area": "439, Cheran Nagar, Perumbakkam, Chennai – 600100",
+    "description": "Multi-speciality hospital campus. Confirm departments and emergency contact directly before visiting.",
+    "phone": "044 4477 7000",
+    "source": "ChennaiProperties locality overview; hospital listing",
+    "sourceUrl": "https://www.chennaiproperties.com/location-overview/perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 2,
+    "name": "C-DOT Hospital",
+    "category": "Healthcare",
+    "area": "2/1029, Perumbakkam Main Road, Kailash Nagar, Perumbakkam – 600100",
+    "description": "Hospital listing in Perumbakkam. Confirm current services and timings before visiting.",
+    "phone": "+91 63811 82510",
+    "source": "Local business listing",
+    "sourceUrl": "https://www.google.com/maps/search/?api=1&query=C-DOT+Hospital+Perumbakkam+Chennai",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 3,
+    "name": "Sholinganallur Government Peripheral Hospital",
+    "category": "Healthcare",
+    "area": "Arasankalani, Perumbakkam – 600131",
+    "description": "Government healthcare facility listed in the Arasankalani area. Confirm services and timings before visiting.",
+    "phone": "",
+    "source": "Local business listing",
+    "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sholinganallur+Government+Peripheral+Hospital+Arasankalani",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 4,
+    "name": "Priya Hospital and Diagnostic Centre",
+    "category": "Healthcare",
+    "area": "Gandhi Society Road, Arasankalani, Perumbakkam – 600131",
+    "description": "Neighbourhood hospital/diagnostic centre listing. Confirm current services and timings.",
+    "phone": "+91 87549 09590",
+    "source": "Local business listing",
+    "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Priya+Hospital+Arasankalani+Perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 5,
+    "name": "SV Hospital",
+    "category": "Healthcare",
+    "area": "12, Antony Nagar Main Road, Perumbakkam – 600100",
+    "description": "Local hospital/clinic listing. Confirm consultation hours before visiting.",
+    "phone": "+91 99417 54605",
+    "source": "Local business listing",
+    "sourceUrl": "https://www.google.com/maps/search/?api=1&query=SV+Hospital+Antony+Nagar+Perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 6,
+    "name": "ORCHIDS The International School",
+    "category": "Education",
+    "area": "Bollineni Zion, Nookampalayam Link Road, Perumbakkam, Chennai",
+    "description": "School listed in the Perumbakkam locality. Contact the school for admissions and current details.",
+    "phone": "88888 88999",
+    "source": "ChennaiProperties locality overview",
+    "sourceUrl": "https://www.chennaiproperties.com/location-overview/perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 7,
+    "name": "Bharathi Vidyalaya Senior Secondary School",
+    "category": "Education",
+    "area": "Cheran Nagar, Perumbakkam, Chennai",
+    "description": "Senior secondary school listed in the locality overview. Confirm campus details directly.",
+    "phone": "044 2277 1044",
+    "source": "ChennaiProperties locality overview",
+    "sourceUrl": "https://www.chennaiproperties.com/location-overview/perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 8,
+    "name": "BVM Global",
+    "category": "Education",
+    "area": "Bollineni Hillside, Perumbakkam Main Road, Chennai",
+    "description": "School campus listed around Perumbakkam. Contact the school for current information.",
+    "phone": "044 4957 8110",
+    "source": "ChennaiProperties locality overview",
+    "sourceUrl": "https://www.chennaiproperties.com/location-overview/perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 9,
+    "name": "Sri Chaitanya Techno School",
+    "category": "Education",
+    "area": "Hospital Road, Indira Priyadarshini Nagar, Perumbakkam, Chennai",
+    "description": "School listing near the Gleneagles hospital campus. Confirm current campus details.",
+    "phone": "73580 59384",
+    "source": "ChennaiProperties locality overview",
+    "sourceUrl": "https://www.chennaiproperties.com/location-overview/perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 10,
+    "name": "NPS International",
+    "category": "Education",
+    "area": "439, Embassy Residency Road, Cheran Nagar, Perumbakkam, Chennai",
+    "description": "School listed near the Gleneagles campus. Contact the school for current details.",
+    "phone": "044 2838 2016",
+    "source": "ChennaiProperties locality overview",
+    "sourceUrl": "https://www.chennaiproperties.com/location-overview/perumbakkam",
+    "verified": "Needs on-site/contact verification"
+  },
+  {
+    "id": 11,
+    "name": "Jaya Nagar Bus Stop",
+    "category": "Transport",
+    "area": "Perumbakkam, Chennai",
+    "description": "Bus stop named in a Perumbakkam locality infrastructure listing. Check live routes and timings with MTC.",
+    "phone": "",
+    "source": "NoBroker locality overview",
+    "sourceUrl": "https://www.nobroker.in/locality-iq/perumbakkam-chennai-liqlt",
+    "verified": "Needs route/timing verification"
+  },
+  {
+    "id": 12,
+    "name": "Indira Nagar Bus Stop",
+    "category": "Transport",
+    "area": "Perumbakkam, Chennai",
+    "description": "Nearby bus stop named in a locality infrastructure listing. Check current routes with MTC.",
+    "phone": "",
+    "source": "NoBroker locality overview",
+    "sourceUrl": "https://www.nobroker.in/locality-iq/perumbakkam-chennai-liqlt",
+    "verified": "Needs route/timing verification"
+  },
+  {
+    "id": 13,
+    "name": "Valluvar Nagar Bus Stop",
+    "category": "Transport",
+    "area": "Perumbakkam, Chennai",
+    "description": "Nearby bus stop named in a locality infrastructure listing. Check current routes with MTC.",
+    "phone": "",
+    "source": "NoBroker locality overview",
+    "sourceUrl": "https://www.nobroker.in/locality-iq/perumbakkam-chennai-liqlt",
+    "verified": "Needs route/timing verification"
+  },
+  {
+    "id": 14,
+    "name": "Perumbakkam Lake",
+    "category": "Parks & Nature",
+    "area": "Perumbakkam, Chennai",
+    "description": "Local lake and natural landmark. Access and public-use conditions should be checked locally.",
+    "phone": "",
+    "source": "NoBroker locality overview",
+    "sourceUrl": "https://www.nobroker.in/locality-iq/perumbakkam-chennai-liqlt",
+    "verified": "Needs access/safety verification"
+  },
+  {
+    "id": 15,
+    "name": "Bollineni Hillside Park",
+    "category": "Parks & Nature",
+    "area": "Bollineni Hillside, Perumbakkam, Chennai",
+    "description": "Park named in a nearby amenities listing. Confirm public access and opening hours.",
+    "phone": "",
+    "source": "SquareYards locality overview",
+    "sourceUrl": "https://www.squareyards.com/perumbakkam-in-chennai-overview-1058",
+    "verified": "Needs access/hours verification"
+  },
+  {
+    "id": 16,
+    "name": "VGP Prabhu Nagar Park",
+    "category": "Parks & Nature",
+    "area": "VGP Prabhu Nagar, Perumbakkam, Chennai",
+    "description": "Park named in a nearby amenities listing. Confirm public access and opening hours.",
+    "phone": "",
+    "source": "SquareYards locality overview",
+    "sourceUrl": "https://www.squareyards.com/perumbakkam-in-chennai-overview-1058",
+    "verified": "Needs access/hours verification"
+  },
+  {
+    "id": 17,
+    "name": "Radha Nagar Park",
+    "category": "Parks & Nature",
+    "area": "Radha Nagar, Perumbakkam, Chennai",
+    "description": "Park named in a nearby amenities listing. Confirm exact location and public access.",
+    "phone": "",
+    "source": "SquareYards locality overview",
+    "sourceUrl": "https://www.squareyards.com/perumbakkam-in-chennai-overview-1058",
+    "verified": "Needs access/hours verification"
+  },
+  {
+    "id": 18,
+    "name": "NRS Complex",
+    "category": "Daily Needs",
+    "area": "Perumbakkam, Chennai",
+    "description": "Shopping destination mentioned in a locality overview. Confirm shops and current operating hours.",
+    "phone": "",
+    "source": "NoBroker locality overview",
+    "sourceUrl": "https://www.nobroker.in/locality-iq/perumbakkam-chennai-liqlt",
+    "verified": "Needs exact-location verification"
+  }
+]
